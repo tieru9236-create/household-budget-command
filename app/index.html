@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraBudget - Intelligent Household Financial Command Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">AB</div>
+        <div class="brand-text">
+          <h1>AuraBudget</h1>
+          <span>Household Command</span>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#/overview" class="nav-item active" data-route="overview">
+          <span class="icon">📊</span> Overview & Net Worth
+        </a>
+        <a href="#/transactions" class="nav-item" data-route="transactions">
+          <span class="icon">💳</span> Cash Flow & Ledger
+        </a>
+        <a href="#/envelopes" class="nav-item" data-route="envelopes">
+          <span class="icon">✉️</span> Envelope Allocations
+        </a>
+        <a href="#/goals" class="nav-item" data-route="goals">
+          <span class="icon">🎯</span> Savings & Debt Goals
+        </a>
+        <a href="#/simulator" class="nav-item" data-route="simulator">
+          <span class="icon">🔮</span> Scenario Simulator
+        </a>
+      </nav>
+
+      <div class="family-widget">
+        <div class="family-title">Household Members</div>
+        <div class="member-pills">
+          <span class="pill active">All Family</span>
+          <span class="pill">Alex (Primary)</span>
+          <span class="pill">Morgan (Partner)</span>
+          <span class="pill">Kids (Joint)</span>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="mode-tag">Offline-First Engine v2.4</div>
+        <div class="sync-status">🟢 Local Storage Verified</div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-title">
+          <h2 id="page-title">Financial Health Dashboard</h2>
+          <p id="page-desc">Real-time consolidated view of income, expenses, and asset growth</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-secondary" id="export-json-btn">Export Data</button>
+          <button class="btn btn-primary" id="add-tx-modal-btn">+ New Transaction</button>
+        </div>
+      </header>
+
+      <section id="content-area" class="content-view">
+        <!-- Rendered dynamically by views/router -->
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
